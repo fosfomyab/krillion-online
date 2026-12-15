@@ -1,0 +1,16 @@
+{
+  "name": "krillion-online",
+  "version": "1.0.0",
+  "description": "Cross-device real-time multiplayer Krillion-style ocean trivia & Puffer Party game",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "dependencies": {
+    "qrcode": "^1.5.4",
+    "ws": "^8.18.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
